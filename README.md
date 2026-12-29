@@ -82,7 +82,7 @@ resume-rag-eval/
 
 ### 2. Clone & install
 ```bash
-git clone https://github.com/rebinnajeeb/resume-rag-eval.git
+git clone https://github.com/aadi0316/RAG-BOT.git
 cd resume-rag-eval
 
 python -m venv .venv
@@ -151,7 +151,13 @@ This brings a **QA / software-testing mindset to AI** — treating LLM answers a
 
 ---
 
+## 📄 Contact
 
+For questions or suggestions, feel free to contact:
+
+- **Name**: Aditya Rana
+- **Email**: adityarana4010@gmail.com
+- **LinkedIn**: [Aditya Rana](https://www.linkedin.com/in/aditya-rana-7490a7366/)
 
 ---
 
