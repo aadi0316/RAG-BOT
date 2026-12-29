@@ -4,13 +4,6 @@ An AI chatbot that answers questions about my resume using **RAG (Retrieval-Augm
 
 Built to answer **only** from the resume (it politely refuses off-topic questions), and to *prove* its quality with measurable evaluation scores instead of guessing.
 
-![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-RAG-1C3C3C)
-![Pinecone](https://img.shields.io/badge/Pinecone-Vector%20DB-000000)
-![Claude](https://img.shields.io/badge/Anthropic-Claude-D97757)
-![DeepEval](https://img.shields.io/badge/DeepEval-LLM%20Eval-6E56CF)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
-
 
 
 ## ✨ Features
